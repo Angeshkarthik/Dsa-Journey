@@ -49,7 +49,7 @@ class Solution {
         }
         int k=j;
         for(int i:nums){
-            ans[k++]=i;
+            ans[j++]=i;
         }
         return ans;
     }
