@@ -6,27 +6,27 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 53 |
-| **Easy** | 35 (66%) |
-| **Medium** | 17 (32%) |
+| **Total Solved** | 54 |
+| **Easy** | 36 (67%) |
+| **Medium** | 17 (31%) |
 | **Hard** | 1 (2%) |
-| **Current Streak** | 🔥 9 days |
-| **Longest Streak** | 🏆 9 days |
+| **Current Streak** | 🔥 10 days |
+| **Longest Streak** | 🏆 10 days |
 
 ### Languages
 
-- **Java**: 47 problems
+- **Java**: 48 problems
 - **MySQL**: 3 problems
 - **Python**: 2 problems
 - **C**: 1 problems
 
 ### Recent Submissions
 
+- ✔ **[2058 - Concatenation of Array](https://leetcode.com/problems/concatenation-of-array)** (Easy) - *Solved in Java*
 - ✔ **[2886 - Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard)** (Easy) - *Solved in Java*
 - ✔ **[0680 - Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii)** (Easy) - *Solved in Java*
 - ✔ **[0392 - Is Subsequence](https://leetcode.com/problems/is-subsequence)** (Easy) - *Solved in Java*
 - ✔ **[0003 - Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters)** (Medium) - *Solved in Java*
-- ✔ **[0118 - Pascal's Triangle](https://leetcode.com/problems/pascal's-triangle)** (Easy) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
