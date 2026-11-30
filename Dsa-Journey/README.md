@@ -6,8 +6,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 56 |
-| **Easy** | 38 (68%) |
+| **Total Solved** | 57 |
+| **Easy** | 39 (68%) |
 | **Medium** | 17 (30%) |
 | **Hard** | 1 (2%) |
 | **Current Streak** | 🔥 10 days |
@@ -15,7 +15,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Languages
 
-- **Java**: 50 problems
+- **Java**: 51 problems
 - **MySQL**: 3 problems
 - **Python**: 2 problems
 - **C**: 1 problems
@@ -25,8 +25,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 - ✔ **[2058 - Concatenation of Array](https://leetcode.com/problems/concatenation-of-array)** (Easy) - *Solved in Java*
 - ✔ **[1603 - Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array)** (Easy) - *Solved in Java*
 - ✔ **[0217 - Contains Duplicate](https://leetcode.com/problems/contains-duplicate)** (Easy) - *Solved in Java*
+- ✔ **[0121 - Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock)** (Easy) - *Solved in Java*
 - ✔ **[2886 - Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard)** (Easy) - *Solved in Java*
-- ✔ **[0680 - Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii)** (Easy) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
