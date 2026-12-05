@@ -10,8 +10,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 | **Easy** | 39 (68%) |
 | **Medium** | 17 (30%) |
 | **Hard** | 1 (2%) |
-| **Current Streak** | 🔥 11 days |
-| **Longest Streak** | 🏆 11 days |
+| **Current Streak** | 🔥 9 days |
+| **Longest Streak** | 🏆 9 days |
 
 ### Languages
 
@@ -22,11 +22,11 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Recent Submissions
 
+- ✔ **[0119 - Pascal's Triangle II](https://leetcode.com/problems/pascal's-triangle-ii)** (Easy) - *Solved in Java*
 - ✔ **[0118 - Pascal's Triangle](https://leetcode.com/problems/pascal's-triangle)** (Easy) - *Solved in Java*
 - ✔ **[0003 - Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters)** (Medium) - *Solved in Java*
 - ✔ **[0016 - 3Sum Closest](https://leetcode.com/problems/3sum-closest)** (Medium) - *Solved in Java*
 - ✔ **[0026 - Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array)** (Easy) - *Solved in Java*
-- ✔ **[2058 - Concatenation of Array](https://leetcode.com/problems/concatenation-of-array)** (Easy) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
