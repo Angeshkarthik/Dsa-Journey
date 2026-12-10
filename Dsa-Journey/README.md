@@ -6,8 +6,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 63 |
-| **Easy** | 41 (65%) |
+| **Total Solved** | 64 |
+| **Easy** | 42 (66%) |
 | **Medium** | 21 (33%) |
 | **Hard** | 1 (2%) |
 | **Current Streak** | 🔥 7 days |
@@ -15,7 +15,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Languages
 
-- **Java**: 57 problems
+- **Java**: 58 problems
 - **MySQL**: 3 problems
 - **Python**: 2 problems
 - **C**: 1 problems
