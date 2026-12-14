@@ -6,9 +6,9 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 77 |
-| **Easy** | 53 (69%) |
-| **Medium** | 23 (30%) |
+| **Total Solved** | 78 |
+| **Easy** | 54 (69%) |
+| **Medium** | 23 (29%) |
 | **Hard** | 1 (1%) |
 | **Current Streak** | 🔥 11 days |
 | **Longest Streak** | 🏆 11 days |
@@ -16,7 +16,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Languages
 
 - **Java**: 67 problems
-- **MySQL**: 7 problems
+- **MySQL**: 8 problems
 - **Python**: 2 problems
 - **C**: 1 problems
 
@@ -26,7 +26,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 - ✔ **[0176 - Second Highest Salary](https://leetcode.com/problems/second-highest-salary)** (Medium) - *Solved in MySQL*
 - ✔ **[0175 - Combine Two Tables](https://leetcode.com/problems/combine-two-tables)** (Easy) - *Solved in MySQL*
 - ✔ **[0596 - Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students)** (Easy) - *Solved in MySQL*
-- ✔ **[1430 - Find the K-Beauty of a Number](https://leetcode.com/problems/find-the-k-beauty-of-a-number)** (Easy) - *Solved in Java*
+- ✔ **[0197 - Rising Temperature](https://leetcode.com/problems/rising-temperature)** (Easy) - *Solved in MySQL*
 
 
 *README updated automatically by LeetTrack Pro.*
