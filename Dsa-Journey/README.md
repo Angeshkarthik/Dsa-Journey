@@ -23,10 +23,10 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Recent Submissions
 
 - ✔ **[0179 - Largest Number](https://leetcode.com/problems/largest-number)** (Medium) - *Solved in Java*
+- ✔ **[0792 - Binary Search](https://leetcode.com/problems/binary-search)** (Easy) - *Solved in Java*
 - ✔ **[1047 - Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations)** (Easy) - *Solved in Java*
 - ✔ **[0581 - Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray)** (Medium) - *Solved in Java*
 - ✔ **[1908 - Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products)** (Easy) - *Solved in MySQL*
-- ✔ **[0176 - Second Highest Salary](https://leetcode.com/problems/second-highest-salary)** (Medium) - *Solved in MySQL*
 
 
 *README updated automatically by LeetTrack Pro.*
