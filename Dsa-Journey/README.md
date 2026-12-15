@@ -6,16 +6,16 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 80 |
-| **Easy** | 55 (69%) |
-| **Medium** | 24 (30%) |
+| **Total Solved** | 81 |
+| **Easy** | 55 (68%) |
+| **Medium** | 25 (31%) |
 | **Hard** | 1 (1%) |
 | **Current Streak** | 🔥 12 days |
 | **Longest Streak** | 🏆 12 days |
 
 ### Languages
 
-- **Java**: 69 problems
+- **Java**: 70 problems
 - **MySQL**: 8 problems
 - **Python**: 2 problems
 - **C**: 1 problems
@@ -26,7 +26,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 - ✔ **[0792 - Binary Search](https://leetcode.com/problems/binary-search)** (Easy) - *Solved in Java*
 - ✔ **[1047 - Maximize Sum Of Array After K Negations](https://leetcode.com/problems/maximize-sum-of-array-after-k-negations)** (Easy) - *Solved in Java*
 - ✔ **[0581 - Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray)** (Medium) - *Solved in Java*
-- ✔ **[1908 - Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products)** (Easy) - *Solved in MySQL*
+- ✔ **[0560 - Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k)** (Medium) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
