@@ -45,17 +45,22 @@
 
 class Solution {
     public int findUnsortedSubarray(int[] nums) {
-        int ans[] = nums.clone();
-        Arrays.sort(ans);
-        int left = 0;
-        int right = nums.length-1;
-        while(left<nums.length && nums[left]==ans[left]){
-            left++;
+        int n = nums.length;
+        int maxSeen = Integer.MIN_VALUE;
+        int minSeen = Integer.MAX_VALUE;
+        int start = -1, end = -1;
+        for(int left=0; left<n; left++) {
+            if (nums[left] < maxSeen) {
+                end = left;
+            }
+            maxSeen = Math.max(maxSeen, nums[left]);
         }
-        if(left==nums.length)return 0;
-        while(right>=0 && nums[right]==ans[right]){
-            right--;
+        for(int right = n-1; right>=0; right--) {
+            if(nums[right] > minSeen) {
+                start = right;
+            }
+            minSeen = Math.min(minSeen, nums[right]);
         }
-        return right-left+1;
+        return start != -1 ? end - start + 1 : 0;
     }
 }
