@@ -10,8 +10,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 | **Easy** | 56 (67%) |
 | **Medium** | 26 (31%) |
 | **Hard** | 1 (1%) |
-| **Current Streak** | 🔥 8 days |
-| **Longest Streak** | 🏆 8 days |
+| **Current Streak** | 🔥 9 days |
+| **Longest Streak** | 🏆 9 days |
 
 ### Languages
 
@@ -22,11 +22,11 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Recent Submissions
 
+- ✔ **[0011 - Container With Most Water](https://leetcode.com/problems/container-with-most-water)** (Medium) - *Solved in Java*
 - ✔ **[0581 - Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray)** (Medium) - *Solved in Java*
 - ✔ **[0054 - Spiral Matrix](https://leetcode.com/problems/spiral-matrix)** (Medium) - *Solved in Java*
 - ✔ **[0498 - Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse)** (Medium) - *Solved in Java*
 - ✔ **[0228 - Summary Ranges](https://leetcode.com/problems/summary-ranges)** (Easy) - *Solved in Java*
-- ✔ **[0179 - Largest Number](https://leetcode.com/problems/largest-number)** (Medium) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
