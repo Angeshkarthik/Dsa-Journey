@@ -57,28 +57,23 @@ class Solution {
     public int minSwaps(int[] nums) {
         int n = nums.length;
         int ones = 0;
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]==1){
+        int zeros = 0;
+        for(int i=0;i<n;i++){
+            if(nums[i]==1)
                 ones++;
-            }
         }
-        int zero=0;
         for(int i=0;i<ones;i++){
-            if(nums[i]==0){
-                zero++;
-            }
+            if(nums[i]==0)
+                zeros++;
         }
-        int min = zero;
-        for(int i=ones;i<nums.length+ones-1;i++){
-            if(nums[(i-ones)%n]==0){
-                zero--;
-            }
-            if(nums[i%n]==0){
-                zero++;
-            }
-            min = Math.min(min,zero);
+        int min = zeros;
+        for(int i=ones;i<n+ones-1;i++){
+            if(nums[(i-ones)%n]==0)
+                zeros--;
+            if(nums[i%n]==0)
+                zeros++;
+            min = Math.min(zeros,min);
         }
         return min;
-
-        }
+    }
 }
