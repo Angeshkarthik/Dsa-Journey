@@ -71,6 +71,9 @@
  *   {"headers": {"Customers": ["id", "name"], "Orders": ["id", "customerId"]}, "rows": {"Customers": [[1, "Joe"], [2, "Henry"], [3, "Sam"], [4, "Max"]], "Orders": [[1, 3], [2, 1]]}}
  */
 
-# Write your MySQL query statement below
-select c.name as Customers from Customers c left join Orders o on c.id = o.customerId
-where o.customerId is null;
+SELECT name AS Customers
+FROM Customers
+WHERE id NOT IN (
+    SELECT customerId
+    FROM Orders
+)
