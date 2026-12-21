@@ -6,8 +6,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 84 |
-| **Easy** | 57 (68%) |
+| **Total Solved** | 85 |
+| **Easy** | 58 (68%) |
 | **Medium** | 26 (31%) |
 | **Hard** | 1 (1%) |
 | **Current Streak** | 🔥 4 days |
@@ -16,7 +16,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Languages
 
 - **Java**: 72 problems
-- **MySQL**: 9 problems
+- **MySQL**: 10 problems
 - **Python**: 2 problems
 - **C**: 1 problems
 
@@ -24,9 +24,9 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 - ✔ **[2255 - Minimum Swaps to Group All 1's Together II](https://leetcode.com/problems/minimum-swaps-to-group-all-1's-together-ii)** (Medium) - *Solved in Java*
 - ✔ **[0181 - Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers)** (Easy) - *Solved in MySQL*
+- ✔ **[0183 - Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order)** (Easy) - *Solved in MySQL*
 - ✔ **[0179 - Largest Number](https://leetcode.com/problems/largest-number)** (Medium) - *Solved in Java*
 - ✔ **[0581 - Shortest Unsorted Continuous Subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray)** (Medium) - *Solved in Java*
-- ✔ **[0011 - Container With Most Water](https://leetcode.com/problems/container-with-most-water)** (Medium) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
