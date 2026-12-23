@@ -22,11 +22,11 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Recent Submissions
 
+- ✔ **[0048 - Rotate Image](https://leetcode.com/problems/rotate-image)** (Medium) - *Solved in Java*
 - ✔ **[0228 - Summary Ranges](https://leetcode.com/problems/summary-ranges)** (Easy) - *Solved in Java*
 - ✔ **[2235 - Capitalize the Title](https://leetcode.com/problems/capitalize-the-title)** (Easy) - *Solved in Java*
 - ✔ **[2255 - Minimum Swaps to Group All 1's Together II](https://leetcode.com/problems/minimum-swaps-to-group-all-1's-together-ii)** (Medium) - *Solved in Java*
 - ✔ **[0181 - Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers)** (Easy) - *Solved in MySQL*
-- ✔ **[0183 - Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order)** (Easy) - *Solved in MySQL*
 
 
 *README updated automatically by LeetTrack Pro.*
