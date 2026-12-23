@@ -37,28 +37,25 @@ class Solution {
     public int[] findDiagonalOrder(int[][] mat) {
         int row = mat.length;
         int col = mat[0].length;
-        int ans[] = new int[row*col];
+        int arr[] = new int[row*col];
         int k = 0;
-        for(int d=0;d<row+col-1;d++){
+        for(int d = 0;d<row+col-1;d++){
             if(d%2==0){
-                int i = Math.min(d,row-1);
-                int j = d-i;
-                while(i>=0 && j<col){
-                    ans[k++] = mat[i][j];
-                    i--;
-                    j++;
+                for(int i=row-1;i>=0;i--){
+                    int j = d-i;
+                    if(j>=0 && j<col){
+                        arr[k++] = mat[i][j];
+                    }
                 }
             }
             else{
-                int i = Math.min(d,col-1);
-                int j = d-i;
-                while(i>=0 && j<row){
-                    ans[k++] = mat[j][i];
-                    i--;
-                    j++;
+                for(int i=0;i<row;i++){
+                    int j = d-i;
+                    if(j>=0 && j<col)
+                    arr[k++] = mat[i][j];
                 }
             }
         }
-        return ans;
+        return arr;
     }
 }
