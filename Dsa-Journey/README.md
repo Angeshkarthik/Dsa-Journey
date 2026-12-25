@@ -6,8 +6,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 89 |
-| **Easy** | 62 (70%) |
+| **Total Solved** | 90 |
+| **Easy** | 63 (70%) |
 | **Medium** | 26 (29%) |
 | **Hard** | 1 (1%) |
 | **Current Streak** | 🔥 8 days |
@@ -15,7 +15,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Languages
 
-- **Java**: 75 problems
+- **Java**: 76 problems
 - **MySQL**: 11 problems
 - **Python**: 2 problems
 - **C**: 1 problems
@@ -23,10 +23,10 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Recent Submissions
 
 - ✔ **[1677 - Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum)** (Easy) - *Solved in Java*
+- ✔ **[0724 - Find Pivot Index](https://leetcode.com/problems/find-pivot-index)** (Easy) - *Solved in Java*
 - ✔ **[0013 - Roman to Integer](https://leetcode.com/problems/roman-to-integer)** (Easy) - *Solved in Java*
 - ✔ **[0048 - Rotate Image](https://leetcode.com/problems/rotate-image)** (Medium) - *Solved in Java*
 - ✔ **[0498 - Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse)** (Medium) - *Solved in Java*
-- ✔ **[0228 - Summary Ranges](https://leetcode.com/problems/summary-ranges)** (Easy) - *Solved in Java*
 
 
 *README updated automatically by LeetTrack Pro.*
