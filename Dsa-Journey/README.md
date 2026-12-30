@@ -6,16 +6,16 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 99 |
-| **Easy** | 68 (69%) |
-| **Medium** | 30 (30%) |
+| **Total Solved** | 100 |
+| **Easy** | 68 (68%) |
+| **Medium** | 31 (31%) |
 | **Hard** | 1 (1%) |
 | **Current Streak** | 🔥 13 days |
 | **Longest Streak** | 🏆 13 days |
 
 ### Languages
 
-- **Java**: 84 problems
+- **Java**: 85 problems
 - **MySQL**: 11 problems
 - **Python**: 3 problems
 - **C**: 1 problems
