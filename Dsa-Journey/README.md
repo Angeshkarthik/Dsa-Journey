@@ -10,8 +10,8 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 | **Easy** | 68 (67%) |
 | **Medium** | 32 (32%) |
 | **Hard** | 1 (1%) |
-| **Current Streak** | 🔥 13 days |
-| **Longest Streak** | 🏆 13 days |
+| **Current Streak** | 🔥 14 days |
+| **Longest Streak** | 🏆 14 days |
 
 ### Languages
 
@@ -22,10 +22,10 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 ### Recent Submissions
 
+- ✔ **[1128 - Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string)** (Easy) - *Solved in Java*
 - ✔ **[0020 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses)** (Easy) - *Solved in Java*
 - ✔ **[0155 - Min Stack](https://leetcode.com/problems/min-stack)** (Medium) - *Solved in Java*
 - ✔ **[0682 - Baseball Game](https://leetcode.com/problems/baseball-game)** (Easy) - *Solved in Java*
-- ✔ **[1128 - Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string)** (Easy) - *Solved in Java*
 - ✔ **[0456 - 132 Pattern](https://leetcode.com/problems/132-pattern)** (Medium) - *Solved in Java*
 
 
