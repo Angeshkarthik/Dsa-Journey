@@ -41,19 +41,19 @@ class Solution {
         Stack<Character>st = new Stack<>();
         for(char i:s.toCharArray()){
             if(st.isEmpty()){
-                st.push(i); 
+                st.push(i);
             }
-            else if(i==st.peek()){
+            else if(st.peek()==i){
                 st.pop();
             }
             else{
                 st.push(i);
             }
         }
-        StringBuilder ans = new StringBuilder();
-        for(char ch:st){
-            ans.append(ch);
+        StringBuilder sb = new StringBuilder();
+        for(char i:st){
+            sb.append(i);
         }
-        return ans.toString();
+        return sb.toString();
     }
 }
