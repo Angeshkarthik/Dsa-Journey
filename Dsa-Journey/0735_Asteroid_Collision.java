@@ -51,9 +51,6 @@
  *   [5,10,-5]
  */
 
-import java.util.ArrayDeque;
-import java.util.Deque;
-
 class Solution {
     public int[] asteroidCollision(int[] asteroids) {
         Deque<Integer> stack = new ArrayDeque<>();
