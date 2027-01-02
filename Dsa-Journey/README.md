@@ -23,9 +23,9 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Recent Submissions
 
 - ✔ **[0020 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses)** (Easy) - *Solved in Java*
+- ✔ **[1128 - Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string)** (Easy) - *Solved in Java*
 - ✔ **[1371 - Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses)** (Medium) - *Solved in Java*
 - ✔ **[0735 - Asteroid Collision](https://leetcode.com/problems/asteroid-collision)** (Medium) - *Solved in Java*
-- ✔ **[1128 - Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string)** (Easy) - *Solved in Java*
 - ✔ **[1078 - Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses)** (Easy) - *Solved in Java*
 
 
