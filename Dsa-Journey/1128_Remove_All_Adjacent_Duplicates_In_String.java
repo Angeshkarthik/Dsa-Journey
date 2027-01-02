@@ -38,22 +38,22 @@
 
 class Solution {
     public String removeDuplicates(String s) {
-        Stack<Character>st = new Stack<>();
-        for(char i:s.toCharArray()){
+        Stack<Character> st = new Stack<>();
+        for(char c:s.toCharArray()){
             if(st.isEmpty()){
-                st.push(i);
+                st.push(c);
             }
-            else if(st.peek()==i){
-                st.pop();
-            }
+            else if(st.peek() == c){
+                    st.pop();
+                }
             else{
-                st.push(i);
+                st.push(c);
             }
-        }
-        StringBuilder sb = new StringBuilder();
-        for(char i:st){
-            sb.append(i);
-        }
-        return sb.toString();
+            }
+            StringBuilder sb = new StringBuilder();
+            for(char c:st){
+                sb.append(c);
+            }
+            return sb.toString();
+        } 
     }
-}
